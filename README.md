@@ -4,7 +4,7 @@ Source code for the Master of Applied Technologies thesis by
 Patikirige Chandula Gayanjalee Ariyathilaka, Unitec Institute of Technology (2026).
 
 ## Contents
-- `New_Complete_Model.ipynb` – complete implementation: dataset preparation,
+- `Complete_Model.ipynb` – complete implementation: dataset preparation,
   Security Guard modules, Model 1 and Model 2 training and evaluation.
 
 ## Datasets (not included)
